@@ -19,3 +19,11 @@ videos/
 *.fdb_latexmk
 *.fls
 *.synctex.gz
+
+# Comparison experiment outputs (keep datasets and trained weights out of Git)
+comparison_runs/
+comparison_cache/
+comparison_evaluation/
+comparison_panels/
+__pycache__/
+*.pyc
