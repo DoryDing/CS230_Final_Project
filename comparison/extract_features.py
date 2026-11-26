@@ -42,12 +42,17 @@ def main():
     meta_path = cache / 'metadata.json'
     import torch
     from transformers import AutoModel
+    from huggingface_hub import model_info
+    # Resolve the public Hub revision explicitly: Transformers 5 no longer
+    # guarantees the private config._commit_hash field. Load that exact SHA
+    # so the recorded provenance always matches the weights used.
+    encoder_commit = model_info(cfg['model'], revision=cfg['revision']).sha
+    if not encoder_commit:
+        raise ValueError('Cannot resolve encoder revision from the Hub')
     device = device_for(args.device)
-    model = AutoModel.from_pretrained(cfg['model'], revision=cfg['revision']).to(device).eval()
+    model = AutoModel.from_pretrained(cfg['model'], revision=encoder_commit).to(device).eval()
     model.requires_grad_(False)
-    metadata['encoder_commit'] = getattr(model.config, '_commit_hash', None)
-    if not metadata['encoder_commit']:
-        raise ValueError('Cannot establish encoder revision; use a Hub checkpoint with a resolved commit')
+    metadata['encoder_commit'] = encoder_commit
     if meta_path.exists() and json.loads(meta_path.read_text()) != metadata:
         raise ValueError('Cache metadata or resolved encoder differs; choose a new cache directory')
     meta_path.write_text(json.dumps(metadata, indent=2))
