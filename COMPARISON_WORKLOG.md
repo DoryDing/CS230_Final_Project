@@ -13,3 +13,11 @@
 - Unit tests are authored but intentionally not run, per user's instruction.
 
 Known limits and later experiments are documented in comparison/README.md.
+
+## CPU unit-test validation
+
+- User authorized the six synthetic unit tests; all six passed on CPU.
+- Added missing scikit-learn in a temporary virtual environment; global Python unchanged.
+- Removed a scalar-conversion warning in a unit-test assertion using detach().item().
+- No DINOv2 download, real dataset read, feature extraction, or formal training performed.
+- Passing unit tests checks limited code behavior, not model accuracy or MPS/CUDA support.

@@ -42,7 +42,7 @@ class ComparisonTests(unittest.TestCase):
         output = model(**forward_inputs(batch, 'cpu'))
         loss, terms = losses(output, batch, {'type': 1, 'mask': 1, 'contrast': .1, 'margin': .5}, 'cpu')
         self.assertTrue(torch.isfinite(loss))
-        self.assertEqual(float(terms['type']), 0)
+        self.assertEqual(terms['type'].detach().item(), 0)
         loss.backward()
         self.assertIsNotNone(model.heatmap.weight.grad)
 

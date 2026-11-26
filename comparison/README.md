@@ -105,6 +105,10 @@ and automatic repair are intentionally not implemented in this first version.
 
 ## Status
 
-This code has received static syntax/config checks only. Unit tests, pretrained
-feature extraction, training, metrics, and hardware feasibility have NOT been run.
-No model performance is claimed.
+Static syntax/config checks and all six synthetic CPU unit tests have passed.
+Pretrained feature extraction, training, real-data evaluation, and MPS/CUDA
+feasibility have NOT been run. No model performance is claimed.
+
+The CPU test used a temporary environment at `/private/tmp/cs230-comparison-unit-venv`
+with existing system PyTorch and an isolated scikit-learn installation. This
+temporary path is not a portable project dependency or an experiment output.
