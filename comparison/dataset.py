@@ -27,11 +27,20 @@ class PairDataset(Dataset):
         return len(self.rows)
 
     def _features(self, relative):
+        # In-memory cache: decompressing .npz every epoch made training I/O bound (~9% GPU use).
+        if not hasattr(self, '_mem'):
+            self._mem = {}
+        if relative not in self._mem:
+            self._mem[relative] = self._load(relative)
+        semantic, color, grid = self._mem[relative]
+        return torch.from_numpy(semantic.astype(np.float32)), torch.from_numpy(color), grid
+
+    def _load(self, relative):
         with np.load(self.cache / feature_name(relative), allow_pickle=False) as z:
-            semantic, color, grid = z['semantic'].astype(np.float32), z['color'].copy(), tuple(z['grid'].tolist())
+            semantic, color, grid = z['semantic'].copy(), z['color'].copy(), tuple(z['grid'].tolist())
         if semantic.shape[0] != grid[0] * grid[1] or color.shape != (semantic.shape[0], 6):
             raise ValueError(f'Invalid cache shapes: {relative}')
-        return torch.from_numpy(semantic), torch.from_numpy(color), grid
+        return semantic, color, grid
 
     def __getitem__(self, i):
         row = self.rows[i]
