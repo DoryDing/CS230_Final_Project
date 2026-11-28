@@ -85,6 +85,10 @@ def main():
         print(f"{name:45s} test F1={m['F1']:.3f} P={m['precision']:.3f} R={m['recall']:.3f} AUROC={m['AUROC']:.3f}")
     print('videos per split:', {s: len({r['video_id'] for r in rows if r['split'] == s}) for s in ('train', 'val', 'test')})
     (out / 'cache_baselines.json').write_text(json.dumps(results, indent=2))
+    with (out / 'scores.csv').open('w') as f:  # per-pair scores for breakdowns by edit type / region size
+        f.write('pair_id,split,' + ','.join(n.split(' ')[0] for n in scores) + '\n')
+        for i, r in enumerate(rows):
+            f.write(f"{r['pair_id']},{r['split']}," + ','.join(f'{s[i]:.6f}' for s in scores.values()) + '\n')
 
 
 if __name__ == '__main__':

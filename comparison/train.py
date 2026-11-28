@@ -70,7 +70,9 @@ def main():
                       'heatmap_threshold': heatmap_threshold, 'validation': metrics,
                       'manifest_sha256': manifest_hash, 'feature_metadata_sha256': digest(Path(args.cache) / 'metadata.json')}
         torch.save(checkpoint, out / 'last.pt')
-        score = (metrics['F1'], metrics['AUROC'] if metrics['AUROC'] is not None else -1)
+        auc = metrics['AUROC'] if metrics['AUROC'] is not None else -1
+        # 'f1' (default) or 'auroc': with few val videos, F1 at a tuned threshold is a noisy selector
+        score = (auc, metrics['F1']) if settings.get('select', 'f1') == 'auroc' else (metrics['F1'], auc)
         if score > best:
             best, stale = score, 0
             torch.save(checkpoint, out / 'best.pt')

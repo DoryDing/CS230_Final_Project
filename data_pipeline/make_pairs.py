@@ -13,6 +13,14 @@ Every source pair yields TWO examples sharing frame_a:
     label 0 (consistent): frame_b passed through the same blend/re-encode with a zero edit
     label 1 (error):      frame_b with the masked region recolored
 Both go through identical processing so the model cannot win by spotting re-encoding.
+
+Data v2 (--edits): besides recoloring one region, an error can be
+    swap     two garments/hair regions exchange their colors (the frame's overall palette is kept,
+             so global color statistics cannot detect it)
+    inpaint  Stable Diffusion inpainting replaces the region (new garment/hairstyle, or removes an
+             accessory): shape/texture/presence changes, not just color.
+For inpaint errors the consistent frame goes through the same crop -> VAE encode/decode -> paste,
+so diffusion artifacts appear in both labels. Use --shard/--num_shards to run several processes.
 """
 import argparse, csv, json, os, random
 import numpy as np
@@ -144,6 +152,119 @@ def null_edit(img, mask):
     return (soft * img.astype(np.float32) + (1 - soft) * img.astype(np.float32)).astype(np.uint8)
 
 
+def feather(mask, sigma=2.0):
+    return cv2.GaussianBlur(mask.astype(np.float32), (0, 0), sigmaX=sigma)[..., None]
+
+
+def mean_delta_e(a, b, mask):
+    la = cv2.cvtColor(a, cv2.COLOR_RGB2LAB).astype(np.float32)[mask]
+    lb = cv2.cvtColor(b, cv2.COLOR_RGB2LAB).astype(np.float32)[mask]
+    return float(np.linalg.norm(la.mean(0) - lb.mean(0))), float(np.linalg.norm(la - lb, axis=1).mean())
+
+
+def swap_colors(img, m1, m2, min_delta_e=20.0):
+    """Exchange the mean Lab colors of two regions (keeps texture/shading, keeps global palette)."""
+    lab = cv2.cvtColor(img, cv2.COLOR_RGB2LAB).astype(np.float32)
+    mu1, mu2 = lab[m1].mean(0), lab[m2].mean(0)
+    new = lab.copy()
+    new[m1] += (mu2 - mu1) * np.array([0.6, 1.0, 1.0], np.float32)  # keep some of the original lightness
+    new[m2] += (mu1 - mu2) * np.array([0.6, 1.0, 1.0], np.float32)
+    rgb = cv2.cvtColor(np.clip(new, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
+    soft = feather(m1 | m2)
+    out = (soft * rgb + (1 - soft) * img.astype(np.float32)).astype(np.uint8)
+    de = min(mean_delta_e(img, out, m1)[0], mean_delta_e(img, out, m2)[0])
+    return (out if de >= min_delta_e else None), de
+
+
+INPAINT_PROMPTS = {
+    "clothing": ["a {c} {g}", "a {c} striped {g}", "a {c} plaid {g}", "a {c} {g} with a large print"],
+    "hair": ["{c} short hair", "{c} curly hair", "{c} hair in a bun", "{c} long straight hair"],
+    "accessory": [None],  # remove the accessory
+}
+COLORS = ["red", "blue", "green", "yellow", "white", "black", "pink", "orange", "purple", "brown", "gray"]
+GARMENTS = {"shirt": "t-shirt", "jacket": "denim jacket", "dress": "dress", "sweater": "knit sweater",
+            "coat": "trench coat", "pants": "jeans", "skirt": "skirt", "tie": "necktie"}
+REMOVE_PROMPT = {"hat": "hair, no hat", "glasses": "face, eyes, no glasses", "bag": "clothes, no bag",
+                 "scarf": "neck and clothes, no scarf", "necklace": "neck, skin, no necklace"}
+
+
+class Inpainter:
+    """Crop around the mask, inpaint at 512x512 with Stable Diffusion, paste back with a feathered mask."""
+    MODELS = ["stable-diffusion-v1-5/stable-diffusion-inpainting", "runwayml/stable-diffusion-inpainting",
+              "stabilityai/stable-diffusion-2-inpainting"]
+
+    def __init__(self, device):
+        import torch
+        from diffusers import AutoPipelineForInpainting
+        self.torch, self.device = torch, device
+        err = None
+        for mid in self.MODELS:
+            try:
+                self.pipe = AutoPipelineForInpainting.from_pretrained(
+                    mid, torch_dtype=torch.float16 if device == "cuda" else torch.float32,
+                    safety_checker=None).to(device)
+                self.model_id = mid
+                break
+            except Exception as e:  # repo moved/removed: try the next mirror
+                err = e
+        else:
+            raise RuntimeError(f"no inpainting model available: {err}")
+        self.pipe.set_progress_bar_config(disable=True)
+        self.pipe.vae.enable_slicing() if hasattr(self.pipe.vae, "enable_slicing") else None
+
+    @staticmethod
+    def crop_box(mask, H, W, pad=1.6, min_side=160):
+        ys, xs = np.where(mask)
+        cy, cx = (ys.min() + ys.max()) / 2, (xs.min() + xs.max()) / 2
+        side = max(min_side, pad * max(ys.max() - ys.min(), xs.max() - xs.min()))
+        side = int(min(side, H, W))
+        y0 = int(np.clip(cy - side / 2, 0, H - side)); x0 = int(np.clip(cx - side / 2, 0, W - side))
+        return y0, x0, side
+
+    def _paste(self, img, patch, box, mask):
+        y0, x0, side = box
+        out = img.astype(np.float32).copy()
+        patch = cv2.resize(patch, (side, side), interpolation=cv2.INTER_AREA).astype(np.float32)
+        soft = feather(mask, 3.0)[y0:y0 + side, x0:x0 + side]
+        out[y0:y0 + side, x0:x0 + side] = soft * patch + (1 - soft) * out[y0:y0 + side, x0:x0 + side]
+        return out.astype(np.uint8)
+
+    def null(self, img, mask, box):
+        """VAE round trip of the same crop: the consistent frame gets the same diffusion artifacts."""
+        torch = self.torch
+        y0, x0, side = box
+        crop = cv2.resize(img[y0:y0 + side, x0:x0 + side], (512, 512), interpolation=cv2.INTER_CUBIC)
+        x = torch.from_numpy(crop).permute(2, 0, 1)[None].to(self.device, self.pipe.vae.dtype) / 127.5 - 1
+        with torch.no_grad():
+            z = self.pipe.vae.encode(x).latent_dist.mean
+            y = self.pipe.vae.decode(z).sample
+        rec = ((y[0].permute(1, 2, 0).float().clamp(-1, 1) + 1) * 127.5).cpu().numpy().astype(np.uint8)
+        return self._paste(img, rec, box, mask)
+
+    def __call__(self, img, mask, name, category, rng, steps=18):
+        H, W = img.shape[:2]
+        box = self.crop_box(mask, H, W)
+        y0, x0, side = box
+        crop = cv2.resize(img[y0:y0 + side, x0:x0 + side], (512, 512), interpolation=cv2.INTER_CUBIC)
+        m = cv2.dilate(mask.astype(np.uint8) * 255, np.ones((7, 7), np.uint8))[y0:y0 + side, x0:x0 + side]
+        m = cv2.resize(m, (512, 512), interpolation=cv2.INTER_NEAREST)
+        if category == "accessory":
+            prompt, what = REMOVE_PROMPT.get(name, "background"), "remove"
+        else:
+            tmpl = INPAINT_PROMPTS[category][rng.integers(len(INPAINT_PROMPTS[category]))]
+            prompt = tmpl.format(c=COLORS[rng.integers(len(COLORS))], g=GARMENTS.get(name, name))
+            what = prompt
+        gen = self.torch.Generator(self.device).manual_seed(int(rng.integers(1 << 30)))
+        res = self.pipe(prompt=prompt + ", photo, realistic, consistent lighting",
+                        negative_prompt="cartoon, drawing, blurry, deformed, text, watermark",
+                        image=Image.fromarray(crop), mask_image=Image.fromarray(m),
+                        num_inference_steps=steps, guidance_scale=7.5, generator=gen,
+                        height=512, width=512).images[0]
+        dil = cv2.dilate(mask.astype(np.uint8), np.ones((7, 7), np.uint8)).astype(bool)
+        out = self._paste(img, np.asarray(res), box, dil)
+        return out, box, dil, what
+
+
 # ---------------------------------------------------------------- helpers
 def resize_short(img, short=448):
     h, w = img.shape[:2]
@@ -171,7 +292,7 @@ def contact_sheet(rows, out_path, n=24, thumb=200):
 
 
 FIELDS = ["pair_id", "video_id", "split", "frame_a", "frame_b", "label", "error_type",
-          "region", "mask_path", "delta_e"]
+          "region", "mask_path", "delta_e", "edit", "area", "edit_detail"]
 
 
 def write_manifest(rows, out):
@@ -188,10 +309,16 @@ def main():
     ap.add_argument("--gap", type=float, nargs=2, default=[2.0, 5.0])
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--device", default=None)
+    ap.add_argument("--edits", default="recolor=1",
+                    help="error mix, e.g. recolor=0.35,swap=0.25,inpaint=0.4 (v1 = recolor only)")
+    ap.add_argument("--min_pixel_de", type=float, default=12.0, help="inpaint: mean per-pixel dE in the mask")
+    ap.add_argument("--shard", type=int, default=0)
+    ap.add_argument("--num_shards", type=int, default=1)
     args = ap.parse_args()
+    mix = {k: float(v) for k, v in (kv.split("=") for kv in args.edits.split(","))}
 
     rng = random.Random(args.seed)
-    nrng = np.random.default_rng(args.seed)
+    nrng = np.random.default_rng(args.seed + 1000 * args.shard)
     for d in ["frames", "masks"]:
         os.makedirs(os.path.join(args.out, d), exist_ok=True)
 
@@ -199,6 +326,7 @@ def main():
     device = args.device or ("cuda" if torch.cuda.is_available() else "cpu")
     print("device:", device)
     seg = Segmenter(device)
+    inpainter = Inpainter(device) if mix.get("inpaint", 0) > 0 else None
 
     vids = sorted(f for f in os.listdir(args.videos) if f.lower().endswith((".mp4", ".mov", ".mkv", ".webm")))
     vid_ids = [os.path.splitext(v)[0] for v in vids]
@@ -207,14 +335,16 @@ def main():
     split_of = {v: ("train" if i < n_tr else "val" if i < n_tr + n_va else "test")
                 for i, v in enumerate(shuffled)}
 
-    rows, sheet_rows, stats = [], [], {"pairs_sampled": 0, "no_region": 0, "too_subtle": 0}
+    rng = random.Random(args.seed + 1000 * args.shard)  # split above uses the shared seed
+    rows, sheet_rows = [], []
+    stats = {"pairs_sampled": 0, "no_region": 0, "too_subtle": 0, **{f"edit_{k}": 0 for k in mix}}
     man = os.path.join(args.out, "manifest.csv")
     if os.path.exists(man):  # resume: keep rows from videos already done
         rows = list(csv.DictReader(open(man)))
         print(f"resuming: {len({r['video_id'] for r in rows})} videos already done")
     done = {r["video_id"] for r in rows}
-    for vf, vid in zip(vids, vid_ids):
-        if vid in done:
+    for i, (vf, vid) in enumerate(zip(vids, vid_ids)):
+        if vid in done or i % args.num_shards != args.shard:
             continue
         pairs = sample_pairs(os.path.join(args.videos, vf), args.pairs_per_video, args.gap, rng)
         stats["pairs_sampled"] += len(pairs)
@@ -233,34 +363,59 @@ def main():
                 stats["no_region"] += 1
                 continue
             name, mask = regions[rng.randrange(len(regions))]
-            edited, de = recolor(fb, mask, nrng)
+            kinds = [k for k in mix if k != "inpaint" or inpainter is not None]
+            colorable = [(n, m) for n, m in regions if REGIONS[n] in ("clothing", "hair")]
+            pairs_ok = [(a, b) for ai, a in enumerate(colorable) for b in colorable[ai + 1:]
+                        if a[0] != b[0] and not (a[1] & b[1]).any()]
+            if not pairs_ok:
+                kinds = [k for k in kinds if k != "swap"]
+            kind = rng.choices(kinds, weights=[mix[k] for k in kinds])[0]
+            null_b, detail = None, ""
+            if kind == "swap":
+                (name, m1), (n2, m2) = pairs_ok[rng.randrange(len(pairs_ok))]
+                mask = m1 | m2
+                edited, de = swap_colors(fb, m1, m2)
+                detail = f"{name}<->{n2}"
+            elif kind == "inpaint":
+                edited, box, mask, detail = inpainter(fb, mask, name, REGIONS[name], nrng)
+                de, pixel_de = mean_delta_e(fb, edited, mask)
+                if pixel_de < args.min_pixel_de:
+                    edited = None
+                else:
+                    null_b = inpainter.null(fb, mask, box)
+            else:
+                edited, de = recolor(fb, mask, nrng)
             if edited is None:
                 stats["too_subtle"] += 1
                 continue
+            stats[f"edit_{kind}"] += 1
+            if null_b is None:
+                null_b = null_edit(fb, mask)
             pid = f"{vid}_{k:03d}"
             pa = f"frames/{pid}_a.jpg"
             pb0, pb1, pm = f"frames/{pid}_b0.jpg", f"frames/{pid}_b1.jpg", f"masks/{pid}.png"
             save_jpg(fa, os.path.join(args.out, pa))
-            save_jpg(null_edit(fb, mask), os.path.join(args.out, pb0))
+            save_jpg(null_b, os.path.join(args.out, pb0))
             save_jpg(edited, os.path.join(args.out, pb1))
             Image.fromarray(mask.astype(np.uint8) * 255).save(os.path.join(args.out, pm))
-            common = dict(video_id=vid, split=split_of[vid], frame_a=pa, region=name, mask_path=pm)
+            common = dict(video_id=vid, split=split_of[vid], frame_a=pa, region=name, mask_path=pm,
+                          edit=kind, area=round(float(mask.mean()), 4))
             rows.append(dict(pair_id=pid + "_c", frame_b=pb0, label=0, error_type="none",
-                             delta_e=0.0, **common))
+                             delta_e=0.0, edit_detail="", **common))
             rows.append(dict(pair_id=pid + "_e", frame_b=pb1, label=1, error_type=REGIONS[name],
-                             delta_e=round(de, 1), **common))
+                             delta_e=round(de, 1), edit_detail=detail, **common))
             if len(sheet_rows) < 24:
-                sheet_rows.append((fa, edited, fb, mask, f"{pid} {name} dE={de:.0f}"))
+                sheet_rows.append((fa, edited, fb, mask, f"{pid} {kind} {name} dE={de:.0f}"))
         write_manifest(rows, args.out)
 
     write_manifest(rows, args.out)
-    contact_sheet(sheet_rows, os.path.join(args.out, "contact_sheet.jpg"))
+    contact_sheet(sheet_rows, os.path.join(args.out, f"contact_sheet_shard{args.shard}.jpg"))
 
     summary = {"videos": len(vids), "examples": len(rows), **stats,
                "per_split": {s: sum(r["split"] == s for r in rows) for s in ["train", "val", "test"]},
                "per_error_type": {t: sum(r["error_type"] == t for r in rows)
                                   for t in ["clothing", "hair", "accessory"]}}
-    json.dump(summary, open(os.path.join(args.out, "summary.json"), "w"), indent=2)
+    json.dump(summary, open(os.path.join(args.out, f"summary_shard{args.shard}.json"), "w"), indent=2)
     with open(os.path.join(args.out, "README.md"), "w") as f:
         f.write(
             "# Pilot pairs (Spot the Goof)\n"

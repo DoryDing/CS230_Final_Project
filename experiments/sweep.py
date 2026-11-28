@@ -17,6 +17,7 @@ VARIANTS = {  # priority order
     'contrast0.1': {'loss': {'contrast': 0.1}},
     'detect_only': {'loss': {'type': 0.0, 'mask': 0.0}},    # no heatmap/type supervision
     'same_position': {'model': {'matching': 'same_position'}},
+    'main_auc': {'training': {'select': 'auroc'}},           # checkpoint chosen by val AUROC
 }
 METRICS = ['F1', 'precision', 'recall', 'AUROC', 'positive_grid_IoU', 'type_macro_F1_on_true_errors']
 
