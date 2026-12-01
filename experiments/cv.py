@@ -25,6 +25,7 @@ def main():
     p.add_argument('--variants', default='main')
     p.add_argument('--seeds', default='42')
     p.add_argument('--device', default='auto')
+    p.add_argument('--config', default='configs/comparison_pilot.json')
     args = p.parse_args()
     root = Path(args.folds)
     folds = sorted(d for d in root.glob('fold*') if d.is_dir())
@@ -40,7 +41,7 @@ def main():
             shutil.copy(args.baseline_feats, fd / 'baselines' / 'feats.npz')
             sh([sys.executable, 'baselines/run_baselines.py', '--data', str(data), '--out', str(fd / 'baselines')], log)
         sh([sys.executable, '-m', 'experiments.sweep', '--data', str(data), '--cache', str(cache), '--root', str(fd / 'runs'),
-            '--only', args.variants, '--seeds', args.seeds, '--device', args.device], log)
+            '--only', args.variants, '--seeds', args.seeds, '--device', args.device, '--config', args.config], log)
         rows = {}
         for name, m in json.loads((fd / 'cache_baselines' / 'cache_baselines.json').read_text()).items():
             rows[name.split(' (')[0]] = {'F1': m['test']['F1'], 'AUROC': m['test']['AUROC']}
