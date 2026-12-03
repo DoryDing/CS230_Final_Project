@@ -43,8 +43,12 @@ def aggregate(root):
     for m in sorted(Path(root).glob('*/seed*/eval_test/metrics.json')):
         variant, seed = m.parts[-4], m.parts[-3]
         hist = [json.loads(l) for l in (m.parents[1] / 'train' / 'history.jsonl').read_text().splitlines()]
-        best = max(hist, key=lambda h: (h['validation']['F1'], h['validation']['AUROC'] or -1))
-        rows.append({'variant': variant, 'seed': seed, 'best_epoch': best['epoch'], 'epochs_run': len(hist),
+        # The epoch actually evaluated is the one saved in best.pt (train.py picks it by val F1 or val
+        # AUROC, depending on training.select); read it from there instead of re-deriving it here.
+        import torch
+        ckpt = torch.load(m.parents[1] / 'train' / 'best.pt', map_location='cpu', weights_only=False)
+        rows.append({'variant': variant, 'seed': seed, 'best_epoch': ckpt['epoch'], 'epochs_run': len(hist),
+                     'select': ckpt['config']['training'].get('select', 'f1'),
                      'test': json.loads(m.read_text()),
                      'val': json.loads((m.parents[1] / 'eval_val' / 'metrics.json').read_text())})
     summary = {}
