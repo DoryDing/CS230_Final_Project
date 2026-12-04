@@ -1,0 +1,13 @@
+{
+  "run_id": "pilot5_20261126T052846Z",
+  "code_commit": "7d9ed5c016d1f3de34ca5c88e5223083269cd2ec",
+  "code": "/content/CS230_Final_Project",
+  "source_data": "/content/drive/.shortcut-targets-by-id/1cFeRautpLjdYn18oaM7DIOFqGahTz04M/230_final_project/data",
+  "local_data": "/content/spot_the_goof/pilot5_20261126T052846Z/data",
+  "local_features": "/content/spot_the_goof/pilot5_20261126T052846Z/patch_cache",
+  "hf_weights_cache": "/content/hf_cache",
+  "persistent_run": "/content/drive/.shortcut-targets-by-id/1cFeRautpLjdYn18oaM7DIOFqGahTz04M/230_final_project/comparison_runs/pilot5_20261126T052846Z",
+  "training": "/content/drive/.shortcut-targets-by-id/1cFeRautpLjdYn18oaM7DIOFqGahTz04M/230_final_project/comparison_runs/pilot5_20261126T052846Z/training",
+  "notebook": "https://colab.research.google.com/drive/1bW1yFmFvmBiFw0fbR_wfNZUqrL1MmSza",
+  "device": "Tesla T4"
+}

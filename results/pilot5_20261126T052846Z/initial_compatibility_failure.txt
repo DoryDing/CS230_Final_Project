@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_1533/1014174116.py", line 8, in <cell line: 0>
+    run_logged([sys.executable,'-m','comparison.extract_features','--data',DATA,'--cache',CACHE,'--config',CONFIG,'--device',DEVICE],'feature_extraction')
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_1533/1147805219.py", line 41, in run_logged
+    if proc.wait()!=0: raise RuntimeError(name+' failed; see '+str(RUN/(name+'.log')))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: feature_extraction failed; see /content/drive/.shortcut-targets-by-id/1cFeRautpLjdYn18oaM7DIOFqGahTz04M/230_final_project/comparison_runs/pilot5_20261126T052846Z/feature_extraction.log

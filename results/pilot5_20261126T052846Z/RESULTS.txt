@@ -1,0 +1,8 @@
+Completed epochs: 5; best epoch: 2
+val: F1=0.8929, AUROC=0.8686, precision=0.9615, recall=0.8333, IoU=0.2129, videos=3
+test: F1=0.7253, AUROC=0.8388, precision=0.7857, recall=0.6735, IoU=0.2962, videos=2
+Verified cached frames: 1368
+Saved panels: 24
+Cache archive MB: 887.5
+
+/content/drive/.shortcut-targets-by-id/1cFeRautpLjdYn18oaM7DIOFqGahTz04M/230_final_project/comparison_runs/pilot5_20261126T052846Z

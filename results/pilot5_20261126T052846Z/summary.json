@@ -1,0 +1,52 @@
+{
+  "run_id": "pilot5_20261126T052846Z",
+  "epochs_completed": 5,
+  "best_epoch": 2,
+  "device": "Tesla T4",
+  "metrics": {
+    "val": {
+      "F1": 0.8928571428571429,
+      "precision": 0.9615384615384616,
+      "recall": 0.8333333333333334,
+      "AUROC": 0.8686111111111111,
+      "threshold": 0.12468539923429489,
+      "examples": 120,
+      "videos": 3,
+      "heatmap_threshold": 0.2,
+      "positive_grid_IoU": 0.21291766588619981,
+      "end_to_end_positive_grid_IoU": 0.2104523581496453,
+      "type_macro_F1_on_true_errors": 0.3276836158192091,
+      "joint_detection_type_recall": 0.8,
+      "normal_flagged_patch_fraction": 0.0008928571428571427
+    },
+    "test": {
+      "F1": 0.7252747252747253,
+      "precision": 0.7857142857142857,
+      "recall": 0.673469387755102,
+      "AUROC": 0.8388171595168679,
+      "threshold": 0.12468539923429489,
+      "examples": 98,
+      "videos": 2,
+      "heatmap_threshold": 0.2,
+      "positive_grid_IoU": 0.2962227114652635,
+      "end_to_end_positive_grid_IoU": 0.2859729430181673,
+      "type_macro_F1_on_true_errors": 0.2682926829268293,
+      "joint_detection_type_recall": 0.3469387755102041,
+      "normal_flagged_patch_fraction": 0.002004373177842565
+    }
+  },
+  "paths": {
+    "run_id": "pilot5_20261126T052846Z",
+    "code_commit": "7d9ed5c016d1f3de34ca5c88e5223083269cd2ec",
+    "code": "/content/CS230_Final_Project",
+    "source_data": "/content/drive/.shortcut-targets-by-id/1cFeRautpLjdYn18oaM7DIOFqGahTz04M/230_final_project/data",
+    "local_data": "/content/spot_the_goof/pilot5_20261126T052846Z/data",
+    "local_features": "/content/spot_the_goof/pilot5_20261126T052846Z/patch_cache",
+    "hf_weights_cache": "/content/hf_cache",
+    "persistent_run": "/content/drive/.shortcut-targets-by-id/1cFeRautpLjdYn18oaM7DIOFqGahTz04M/230_final_project/comparison_runs/pilot5_20261126T052846Z",
+    "training": "/content/drive/.shortcut-targets-by-id/1cFeRautpLjdYn18oaM7DIOFqGahTz04M/230_final_project/comparison_runs/pilot5_20261126T052846Z/training",
+    "notebook": "https://colab.research.google.com/drive/1bW1yFmFvmBiFw0fbR_wfNZUqrL1MmSza",
+    "device": "Tesla T4"
+  },
+  "note": "Five-epoch pilot, one seed. Thresholds and checkpoint chosen on validation only. Test videos are few; do not claim broad generalization."
+}

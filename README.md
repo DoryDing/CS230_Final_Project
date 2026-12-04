@@ -18,6 +18,9 @@ Frozen DINOv2-B patch features → cross-attention comparison module → error, 
 | `experiments/make_folds.py`, `experiments/cv.py` | 5-fold cross-validation by video, reusing the feature cache. |
 | `experiments/breakdown.py` | Test AUROC by edit type and region size, model vs baselines. |
 | `configs/` | `comparison_pilot.json` (defaults); `comparison_final.json` = same with checkpoint selection by val AUROC. |
+| `experiments/report_checks.py` | Error-analysis numbers in the report (swap labels, global color shift, per-fold AUROC, checkpoint epochs). |
+| `results/` | Metrics, predictions and summaries of every experiment (no checkpoints). See `results/README.md`. |
+| `notebooks/` | The Colab notebooks that ran the experiments. |
 | `tests/test_comparison.py` | Unit tests for the model, padding, losses and metrics. |
 | `milestone/` | Milestone LaTeX source. |
 

@@ -1,0 +1,99 @@
+{
+  "runs": [
+    {
+      "variant": "main",
+      "seed": "seed42",
+      "best_epoch": 5,
+      "epochs_run": 13,
+      "test": {
+        "F1": 0.6073298429319371,
+        "precision": 1.0,
+        "recall": 0.43609022556390975,
+        "AUROC": 0.8670925433885466,
+        "threshold": 0.9285219311714172,
+        "examples": 266,
+        "videos": 5,
+        "heatmap_threshold": 0.65,
+        "positive_grid_IoU": 0.3155904732265454,
+        "end_to_end_positive_grid_IoU": 0.21411647642657763,
+        "type_macro_F1_on_true_errors": 0.5818050040965526,
+        "joint_detection_type_recall": 0.22556390977443608,
+        "normal_flagged_patch_fraction": 0.008257250268528462
+      },
+      "val": {
+        "F1": 0.891566265060241,
+        "precision": 0.9024390243902439,
+        "recall": 0.8809523809523809,
+        "AUROC": 0.8996598639455782,
+        "threshold": 0.9285219311714172,
+        "examples": 84,
+        "videos": 3,
+        "heatmap_threshold": 0.65,
+        "positive_grid_IoU": 0.3980642831993288,
+        "end_to_end_positive_grid_IoU": 0.378677513998895,
+        "type_macro_F1_on_true_errors": 0.3333333333333333,
+        "joint_detection_type_recall": 0.8809523809523809,
+        "normal_flagged_patch_fraction": 0.05670705782312926
+      }
+    }
+  ],
+  "summary": {
+    "main": {
+      "n_seeds": 1,
+      "seeds": [
+        "seed42"
+      ],
+      "best_epochs": [
+        5
+      ],
+      "val_F1": [
+        0.891566265060241,
+        0.0
+      ],
+      "val_precision": [
+        0.9024390243902439,
+        0.0
+      ],
+      "val_recall": [
+        0.8809523809523809,
+        0.0
+      ],
+      "val_AUROC": [
+        0.8996598639455782,
+        0.0
+      ],
+      "val_positive_grid_IoU": [
+        0.3980642831993288,
+        0.0
+      ],
+      "val_type_macro_F1_on_true_errors": [
+        0.3333333333333333,
+        0.0
+      ],
+      "test_F1": [
+        0.6073298429319371,
+        0.0
+      ],
+      "test_precision": [
+        1.0,
+        0.0
+      ],
+      "test_recall": [
+        0.43609022556390975,
+        0.0
+      ],
+      "test_AUROC": [
+        0.8670925433885466,
+        0.0
+      ],
+      "test_positive_grid_IoU": [
+        0.3155904732265454,
+        0.0
+      ],
+      "test_type_macro_F1_on_true_errors": [
+        0.5818050040965526,
+        0.0
+      ]
+    }
+  }
+}

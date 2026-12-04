@@ -1,0 +1,2970 @@
+[
+  {
+    "pair_id": "px004_002_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.3112272024154663,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000000.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_002_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.3871244788169861,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000001.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_003_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.13752321898937225,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000002.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_003_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.3773825764656067,
+    "true_type": 2,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000003.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_004_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.22131991386413574,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000004.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_004_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.8861210942268372,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000005.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_005_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.1433085799217224,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000006.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_005_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.6607699394226074,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000007.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_006_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.20626972615718842,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000008.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_006_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.3001427948474884,
+    "true_type": 2,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000009.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_007_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.11966780573129654,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000010.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_007_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.12799662351608276,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000011.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_008_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.2767866849899292,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000012.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_008_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.8330909609794617,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000013.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_010_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.20309054851531982,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000014.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_010_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.729498565196991,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000015.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_011_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.12754061818122864,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000016.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_011_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.8340408802032471,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000017.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_017_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.24020163714885712,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000018.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_017_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.8387480974197388,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000019.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_019_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.2712109088897705,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000020.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_019_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.5748836398124695,
+    "true_type": 2,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000021.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_020_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.08798730373382568,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000022.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_020_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.5433887243270874,
+    "true_type": 2,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000023.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_021_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.22060701251029968,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000024.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_021_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.6506915092468262,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000025.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_022_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.24350865185260773,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000026.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_022_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.5797162652015686,
+    "true_type": 2,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000027.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_025_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.28183358907699585,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000028.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_025_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.6816078424453735,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000029.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_026_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.2931426465511322,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000030.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_026_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.7918153405189514,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000031.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_027_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.28175628185272217,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000032.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_027_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.6107998490333557,
+    "true_type": 2,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000033.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_029_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.24507834017276764,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000034.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_029_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.6774023175239563,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000035.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_031_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.26656532287597656,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000036.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_031_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.9238258004188538,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000037.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_032_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.2534407377243042,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000038.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_032_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.9178156852722168,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000039.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_034_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.22014783322811127,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000040.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_034_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.7789950370788574,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000041.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_035_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.30869027972221375,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000042.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_035_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.8606384992599487,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000043.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_038_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.22878076136112213,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000044.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_038_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.8803671002388,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000045.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_039_c",
+    "video_id": "px004",
+    "label": 0,
+    "score": 0.267724871635437,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000046.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px004_039_e",
+    "video_id": "px004",
+    "label": 1,
+    "score": 0.5488665103912354,
+    "true_type": 2,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000047.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_001_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.3083457350730896,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000048.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_001_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.7549843192100525,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000049.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_003_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.9357924461364746,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000050.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_003_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9665411710739136,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000051.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px017_004_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.8483264446258545,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000052.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_004_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.8440558910369873,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000053.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_007_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.702034056186676,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000054.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_007_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.7412366271018982,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000055.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_008_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.828253448009491,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000056.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_008_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9644331932067871,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000057.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px017_009_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.9146703481674194,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000058.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_009_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9111691117286682,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000059.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_013_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.9349970817565918,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000060.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_013_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9759791493415833,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000061.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px017_015_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.2572816014289856,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000062.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_015_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.7287294268608093,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000063.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_017_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.9357924461364746,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000064.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_017_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9809136986732483,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000065.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px017_019_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.9357924461364746,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000066.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_019_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9732624292373657,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000067.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px017_020_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.8421207070350647,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000068.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_020_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.8441632390022278,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000069.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_025_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.9348328113555908,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000070.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_025_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9355064630508423,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000071.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_027_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.7646675705909729,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000072.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_027_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.7634677886962891,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000073.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_028_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.32420942187309265,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000074.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_028_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.754086971282959,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000075.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_029_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.8725263476371765,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000076.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_029_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.8665167093276978,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000077.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_031_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.8743018507957458,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000078.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_031_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.8671098351478577,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000079.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_035_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.9352612495422363,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000080.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_035_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9701250195503235,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000081.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px017_036_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.49952539801597595,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000082.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_036_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.9032975435256958,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000083.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_038_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.6775929927825928,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000084.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_038_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.7773719429969788,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000085.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_039_c",
+    "video_id": "px017",
+    "label": 0,
+    "score": 0.7744758129119873,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000086.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px017_039_e",
+    "video_id": "px017",
+    "label": 1,
+    "score": 0.7898348569869995,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000087.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_000_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8592525720596313,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000088.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_000_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9253982901573181,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000089.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_001_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9276246428489685,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000090.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_001_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9413192868232727,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000091.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_002_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9223673343658447,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000092.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_002_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9328662753105164,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000093.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_003_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8808774948120117,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000094.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_003_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9286883473396301,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000095.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_004_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9160818457603455,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000096.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_004_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9366142749786377,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000097.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_005_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8695802092552185,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000098.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_005_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9360538721084595,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000099.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_006_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9037327170372009,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000100.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_006_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9382492899894714,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000101.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_007_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8884793519973755,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000102.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_007_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9341128468513489,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000103.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_008_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9087345600128174,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000104.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_008_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9576473832130432,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000105.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_009_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.902856707572937,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000106.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_009_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9358385801315308,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000107.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_010_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8653743267059326,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000108.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_010_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9002025127410889,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000109.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_011_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8827832341194153,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000110.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_011_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9260008335113525,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000111.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_012_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8842495083808899,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000112.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_012_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9545725584030151,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000113.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_013_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9231566190719604,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000114.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_013_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9412562251091003,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000115.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_014_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9161604642868042,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000116.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_014_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9554924368858337,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000117.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_015_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8594345450401306,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000118.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_015_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9493851661682129,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000119.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_016_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8602012991905212,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000120.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_016_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9103647470474243,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000121.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_017_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8892598748207092,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000122.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_017_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9458368420600891,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000123.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_018_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9170088171958923,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000124.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_018_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9320554137229919,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000125.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_019_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8724028468132019,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000126.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_019_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9474863409996033,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000127.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_020_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9488738775253296,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000128.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_020_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9761309623718262,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000129.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_021_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9117094874382019,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000130.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_021_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9475992321968079,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000131.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_022_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8825284838676453,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000132.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_022_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.917076826095581,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000133.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_023_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9263975024223328,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000134.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_023_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9508075714111328,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000135.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_024_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9215852618217468,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000136.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_024_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9429200291633606,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000137.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_025_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9427552819252014,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000138.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_025_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9613385200500488,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000139.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_026_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8767378926277161,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000140.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_026_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9217678308486938,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000141.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_027_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9122776389122009,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000142.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_027_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9512673020362854,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000143.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_028_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9243999719619751,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000144.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_028_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9450263977050781,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000145.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_029_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.7559188604354858,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000146.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_029_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.8941625356674194,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000147.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_030_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9142513275146484,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000148.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_030_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9195159673690796,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000149.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_031_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8085606098175049,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000150.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_031_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9515882134437561,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000151.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_032_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8980029821395874,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000152.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_032_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.94819176197052,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000153.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_033_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9217029213905334,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000154.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_033_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9529469609260559,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000155.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px028_034_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8065406084060669,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000156.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_034_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.8832603693008423,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000157.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_035_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8766801953315735,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000158.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_035_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9067160487174988,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000159.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_036_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9096944332122803,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000160.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_036_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9341477155685425,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000161.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_037_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8263387680053711,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000162.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_037_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9309338927268982,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000163.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_038_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.8740209341049194,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000164.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_038_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.9350218176841736,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000165.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_039_c",
+    "video_id": "px028",
+    "label": 0,
+    "score": 0.9082597494125366,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000166.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px028_039_e",
+    "video_id": "px028",
+    "label": 1,
+    "score": 0.927124559879303,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000167.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_000_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.9193227887153625,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000168.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_000_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.9195950627326965,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000169.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_007_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.8968409299850464,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000170.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_007_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.9571066498756409,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000171.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px035_016_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.8644188046455383,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000172.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_016_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.9363227486610413,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000173.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_017_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.8434197306632996,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000174.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_017_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.8721312880516052,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000175.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_019_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.8657932877540588,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000176.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_019_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.8440117835998535,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000177.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_023_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.874545693397522,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000178.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_023_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.875354528427124,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000179.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_025_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.8952869772911072,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000180.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_025_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.8915863633155823,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000181.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_027_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.8548458218574524,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000182.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_027_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.8430532217025757,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000183.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_030_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.8543276190757751,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000184.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_030_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.839551568031311,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000185.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_031_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.853165328502655,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000186.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_031_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.9290443658828735,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000187.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_032_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.9026773571968079,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000188.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_032_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.9028070569038391,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000189.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_036_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.89837247133255,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000190.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_036_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.9510854482650757,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000191.npz",
+    "predicted_error": true
+  },
+  {
+    "pair_id": "px035_038_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.8693341612815857,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000192.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_038_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.8636114001274109,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000193.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_039_c",
+    "video_id": "px035",
+    "label": 0,
+    "score": 0.9065164923667908,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000194.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px035_039_e",
+    "video_id": "px035",
+    "label": 1,
+    "score": 0.8983595371246338,
+    "true_type": 0,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000195.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_002_c",
+    "video_id": "px040",
+    "label": 0,
+    "score": 0.4496971368789673,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000196.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_002_e",
+    "video_id": "px040",
+    "label": 1,
+    "score": 0.5431334376335144,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000197.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_005_c",
+    "video_id": "px040",
+    "label": 0,
+    "score": 0.4182323217391968,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000198.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_005_e",
+    "video_id": "px040",
+    "label": 1,
+    "score": 0.4846939444541931,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000199.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_009_c",
+    "video_id": "px040",
+    "label": 0,
+    "score": 0.5267046689987183,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000200.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_009_e",
+    "video_id": "px040",
+    "label": 1,
+    "score": 0.8522675633430481,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000201.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_016_c",
+    "video_id": "px040",
+    "label": 0,
+    "score": 0.5462617874145508,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000202.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_016_e",
+    "video_id": "px040",
+    "label": 1,
+    "score": 0.775657057762146,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000203.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_025_c",
+    "video_id": "px040",
+    "label": 0,
+    "score": 0.5687478184700012,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000204.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_025_e",
+    "video_id": "px040",
+    "label": 1,
+    "score": 0.6202049255371094,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000205.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_028_c",
+    "video_id": "px040",
+    "label": 0,
+    "score": 0.16512036323547363,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000206.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_028_e",
+    "video_id": "px040",
+    "label": 1,
+    "score": 0.8085454106330872,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000207.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_032_c",
+    "video_id": "px040",
+    "label": 0,
+    "score": 0.4833696186542511,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000208.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_032_e",
+    "video_id": "px040",
+    "label": 1,
+    "score": 0.4818618595600128,
+    "true_type": 1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000209.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_034_c",
+    "video_id": "px040",
+    "label": 0,
+    "score": 0.607238233089447,
+    "true_type": -1,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000210.npz",
+    "predicted_error": false
+  },
+  {
+    "pair_id": "px040_034_e",
+    "video_id": "px040",
+    "label": 1,
+    "score": 0.645847499370575,
+    "true_type": 2,
+    "predicted_type": 0,
+    "grid": [
+      16,
+      28
+    ],
+    "heatmap_file": "heatmaps/000211.npz",
+    "predicted_error": false
+  }
+]

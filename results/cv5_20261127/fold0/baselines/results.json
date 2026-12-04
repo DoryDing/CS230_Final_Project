@@ -1,0 +1,62 @@
+{
+  "B0 color-hist": {
+    "test_F1": 0.667,
+    "precision": 0.5,
+    "recall": 1.0,
+    "AUROC": 0.575,
+    "threshold": 0.09961637109518051,
+    "recall_by_dE": {
+      "dE<40": 1.0,
+      "40-80": 1.0,
+      ">=80": 1.0
+    }
+  },
+  "B1 dino-global (no training)": {
+    "test_F1": 0.663,
+    "precision": 0.504,
+    "recall": 0.966,
+    "AUROC": 0.518,
+    "threshold": 0.03890383243560791,
+    "recall_by_dE": {
+      "dE<40": 1.0,
+      "40-80": 1.0,
+      ">=80": 0.875
+    }
+  },
+  "R1 dino-mask (oracle mask)": {
+    "test_F1": 0.667,
+    "precision": 0.5,
+    "recall": 1.0,
+    "AUROC": 0.527,
+    "threshold": 0.019641578197479248,
+    "recall_by_dE": {
+      "dE<40": 1.0,
+      "40-80": 1.0,
+      ">=80": 1.0
+    }
+  },
+  "R2 color-mask (oracle mask)": {
+    "test_F1": 0.692,
+    "precision": 0.622,
+    "recall": 0.78,
+    "AUROC": 0.627,
+    "threshold": 135.51365661621094,
+    "recall_by_dE": {
+      "dE<40": 0.867,
+      "40-80": 0.846,
+      ">=80": 0.562
+    }
+  },
+  "B2 dino-logreg (C=0.01)": {
+    "test_F1": 0.623,
+    "precision": 0.511,
+    "recall": 0.797,
+    "AUROC": 0.514,
+    "threshold": 0.46936198071697494,
+    "recall_by_dE": {
+      "dE<40": 0.8,
+      "40-80": 0.769,
+      ">=80": 0.812
+    }
+  }
+}

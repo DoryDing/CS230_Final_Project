@@ -1,0 +1,32 @@
+{
+  "features": {
+    "model": "facebook/dinov2-base",
+    "revision": "main",
+    "dim": 768,
+    "short": 224,
+    "max_long": 392,
+    "patch": 14
+  },
+  "model": {
+    "dim": 768,
+    "width": 128,
+    "heads": 4,
+    "dropout": 0.1,
+    "use_color": false,
+    "matching": "cross"
+  },
+  "loss": {
+    "type": 0.25,
+    "mask": 1.0,
+    "contrast": 0.0,
+    "margin": 0.5
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 4,
+    "epochs": 40,
+    "patience": 8,
+    "lr": 0.0001,
+    "weight_decay": 0.01
+  }
+}

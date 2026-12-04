@@ -1,0 +1,15 @@
+{
+  "F1": 0.9009009009009009,
+  "precision": 0.9803921568627451,
+  "recall": 0.8333333333333334,
+  "AUROC": 0.8744444444444445,
+  "threshold": 0.40108874440193176,
+  "examples": 120,
+  "videos": 3,
+  "heatmap_threshold": 0.2,
+  "positive_grid_IoU": 0.39036662716005105,
+  "end_to_end_positive_grid_IoU": 0.37495424593962035,
+  "type_macro_F1_on_true_errors": 0.3276836158192091,
+  "joint_detection_type_recall": 0.8,
+  "normal_flagged_patch_fraction": 0.023921130952380954
+}

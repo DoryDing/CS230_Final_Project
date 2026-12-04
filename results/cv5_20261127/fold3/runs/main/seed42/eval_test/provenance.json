@@ -1,0 +1,37 @@
+{
+  "split": "test",
+  "checkpoint_sha256": "01fa1afd6f77a71b57b63b0a06530a70aeed3b77ea839e4900546c1130bb061c",
+  "manifest_sha256": "512c8bcd7a923eeeea3d3ce6db3bad6c2a003ac338b5f3941d51276c4f6e74bd",
+  "config": {
+    "features": {
+      "model": "facebook/dinov2-base",
+      "revision": "main",
+      "dim": 768,
+      "short": 224,
+      "max_long": 392,
+      "patch": 14
+    },
+    "model": {
+      "dim": 768,
+      "width": 128,
+      "heads": 4,
+      "dropout": 0.1,
+      "use_color": true,
+      "matching": "cross"
+    },
+    "loss": {
+      "type": 0.25,
+      "mask": 1.0,
+      "contrast": 0.0,
+      "margin": 0.5
+    },
+    "training": {
+      "seed": 42,
+      "batch_size": 4,
+      "epochs": 40,
+      "patience": 8,
+      "lr": 0.0001,
+      "weight_decay": 0.01
+    }
+  }
+}
